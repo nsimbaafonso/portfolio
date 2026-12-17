@@ -67,7 +67,7 @@ export default function Experiencia() {
 
         {/* Linha cronológica */}
         <div className="relative">
-          <div className="absolute bottom-0 left-[9px] top-2 hidden w-px bg-white/10 sm:block"></div>
+          <div className="absolute bottom-0 left-2.25 top-2 hidden w-px bg-white/10 sm:block"></div>
 
           <div className="space-y-8">
             {experiences.map((experience) => (
