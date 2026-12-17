@@ -23,6 +23,16 @@ const skills = [
     ],
   },
   {
+    category: "Inteligência Artificial",
+    technologies: [
+      { name: "ChatGPT", icon: null },
+      { name: "Claude", icon: null },
+      { name: "Gemini", icon: null },
+      { name: "GitHub Copilot", icon: "fab fa-github" },
+      { name: "IA Generativa", icon: "fas fa-brain" },
+    ],
+  },
+  {
     category: "Ferramentas",
     technologies: [
       { name: "Git", icon: "fab fa-git-alt" },
@@ -83,7 +93,11 @@ export default function Competencias() {
                       ></i>
                     ) : (
                       <span className="text-xs font-bold text-muted">
-                        {technology.name === "Next.js" ? "N" : "TW"}
+                        {technology.name === "Next.js"
+                          ? "N"
+                          : technology.name === "Tailwind CSS"
+                            ? "TW"
+                            : "AI"}
                       </span>
                     )}
 
