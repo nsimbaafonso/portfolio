@@ -1,0 +1,220 @@
+{  "Metadata": {
+    "title": "Nsimba Afonso",
+    "description": "Sou Nsimba Afonso, desenvolvedor web com experiência em criação de websites, aplicações web e sistemas de gestão. Conheça os meus projetos e competências em PHP, Laravel, React e Next.js.",
+    "ogDescription": "Conheça o trabalho de Nsimba Afonso no desenvolvimento de websites, aplicações web e sistemas de gestão, com projetos desenvolvidos em PHP, Laravel, React e Next.js.",
+    "twitterDescription": "Desenvolvimento de websites, aplicações web e sistemas de gestão. Conheça os meus projetos e competências.",
+    "keywords": [
+      "Nsimba Afonso",
+      "Desenvolvedor Web",
+      "Programador Web",
+      "Desenvolvimento de Websites",
+      "Aplicações Web",
+      "Sistemas de Gestão",
+      "PHP",
+      "Laravel",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "MySQL"
+    ]
+  },
+
+  "Header": {
+    "home": "Início",
+    "about": "Sobre mim",
+    "skills": "Competências",
+    "services": "Serviços",
+    "projects": "Projetos",
+    "experience": "Experiência",
+    "contact": "Contato",
+    "selectLanguage": "Selecionar idioma",
+    "closeMenu": "Fechar menu",
+    "openMenu": "Abrir menu"
+  },
+
+  "Footer": {
+    "home": "Início",
+    "about": "Sobre mim",
+    "projects": "Projetos",
+    "contact": "Contato",
+    "profession": "Desenvolvedor Web",
+    "navigation": "Navegação do rodapé",
+    "copyright": "Todos os direitos reservados."
+    },
+
+    "Hero": {
+        "greeting": "Olá, sou",
+        "subtitle": "Desenvolvo soluções digitais para ideias e negócios.",
+        "description": "Sou desenvolvedor web apaixonado por tecnologia e criação de soluções digitais. Trabalho no desenvolvimento de websites e aplicações web, com foco em funcionalidade, desempenho e boas experiências para os utilizadores.",
+        "projectsButton": "Ver projetos",
+        "contactButton": "Entrar em contato",
+        "technologies": "Tecnologias que utilizo",
+        "imageAlt": "Nsimba Afonso, desenvolvedor web"
+    },
+
+    "About": {
+        "title": "Sobre mim",
+        "subtitle": "Transformo ideias em soluções digitais funcionais.",
+        "paragraph1": "Sou Nsimba Afonso, desenvolvedor web com interesse na criação de websites e aplicações que resolvem problemas reais. Gosto de transformar ideias em projetos funcionais, desde a estrutura e o desenvolvimento até à experiência do utilizador.",
+        "paragraph2": "Ao longo da minha jornada, tenho desenvolvido competências em tecnologias como PHP, Laravel, JavaScript, React e Next.js. Procuro melhorar continuamente, aprender novas tecnologias e desenvolver soluções cada vez melhores.",
+        "button": "Vamos conversar",
+        "features": {
+            "web": {
+            "title": "Desenvolvimento Web",
+            "description": "Criação de websites e aplicações web."
+            },
+            "problems": {
+            "title": "Resolução de Problemas",
+            "description": "Desenvolvimento de soluções para necessidades reais."
+            },
+            "learning": {
+            "title": "Aprendizagem Contínua",
+            "description": "Evolução constante das minhas competências técnicas."
+            },
+            "technology": {
+            "title": "Novas Tecnologias",
+            "description": "Exploração de ferramentas e tecnologias modernas."
+            }
+        }
+    },
+
+    "Skills": {
+        "title": "Competências",
+        "description": "Tecnologias, ferramentas e conhecimentos que utilizo no desenvolvimento de soluções digitais e na área de informática.",
+        "categories": {
+            "frontend": "Frontend",
+            "backend": "Backend e Base de Dados",
+            "artificialIntelligence": "Inteligência Artificial",
+            "tools": "Ferramentas",
+            "otherSkills": "Outras Competências"
+        }
+    },
+
+    "Services": {
+        "title": "Serviços",
+        "description": "Soluções tecnológicas para ajudar empresas e pessoas a desenvolverem as suas ideias e melhorarem os seus processos.",
+        "button": "Solicitar um serviço",
+        "items": {
+            "websites": {
+            "title": "Desenvolvimento de Websites",
+            "description": "Criação de websites modernos, responsivos e profissionais para empresas, negócios e marcas pessoais."
+            },
+            "applications": {
+            "title": "Aplicações Web",
+            "description": "Desenvolvimento de aplicações web funcionais e dinâmicas, adaptadas às necessidades de cada projeto."
+            },
+            "management": {
+            "title": "Sistemas de Gestão",
+            "description": "Criação de sistemas para gerir informações, clientes, atividades e processos empresariais."
+            },
+            "technicalSupport": {
+            "title": "Manutenção e Suporte Técnico",
+            "description": "Assistência técnica, manutenção de computadores e resolução de problemas informáticos."
+            }
+        }
+    },
+
+    "Projects": {
+        "title": "Projetos",
+        "description": "Alguns dos projetos que desenvolvi, aplicando conhecimentos e tecnologias na criação de soluções digitais.",
+        "viewProject": "Ver projeto",
+        "sourceCode": "Código-fonte",
+        "items": {
+            "imotec": {
+            "category": "Website Institucional",
+            "description": "Website institucional para uma empresa do setor da construção civil, com apresentação de serviços, projetos e informações da empresa.",
+            "imageAlt": "Imagem do projeto {title}"
+            },
+            "mesaAngola": {
+            "category": "Website",
+            "description": "Plataforma digital desenvolvida para apresentar informações e facilitar o acesso aos serviços da Mesa Angola.",
+            "imageAlt": "Imagem do projeto {title}"
+            },
+            "contamais": {
+            "category": "Website Institucional",
+            "description": "Website institucional para uma empresa de contabilidade, com apresentação dos serviços e canais de contacto.",
+            "imageAlt": "Imagem do projeto {title}"
+            }
+        }
+    },
+
+    "Experience": {
+        "title": "Experiência",
+        "description": "A minha trajetória profissional e as experiências que contribuíram para o desenvolvimento das minhas competências.",
+        "current": "Atual",
+        "items": {
+            "hossidev": {
+            "role": "Desenvolvedor Front-end",
+            "period": "Abril de 2026 – Presente",
+            "duration": "9 meses",
+            "location": "Presencial",
+            "description": [
+                "Desenvolvimento de interfaces e funcionalidades web.",
+                "Prestação de suporte técnico informático."
+            ]
+            },
+            "nwayami": {
+            "role": "Desenvolvedor Front-end",
+            "period": "Outubro de 2025 – Abril de 2026",
+            "duration": "7 meses",
+            "location": "Presencial",
+            "description": [
+                "Desenvolvimento web.",
+                "Criação de sites empresariais.",
+                "Suporte técnico.",
+                "Integrações e otimizações."
+            ]
+            },
+            "cfp": {
+            "role": "Desenvolvedor Full Stack (Estagiário)",
+            "period": "Março de 2025 – Junho de 2025",
+            "duration": "4 meses",
+            "location": "Luanda, Angola",
+            "description": []
+            },
+            "autonomous": {
+            "role": "Orientador Técnico de Projeto Final de Curso",
+            "period": "Junho de 2022 – Julho de 2022",
+            "duration": "2 meses",
+            "location": "Instituto Médio Politécnico Alda Lara",
+            "description": [
+                "Orientação de alunos do ensino médio técnico no desenvolvimento de um projeto prático de redes.",
+                "Simulação de uma rede LAN corporativa utilizando VirtualBox e múltiplas máquinas virtuais.",
+                "Ensino de conceitos de infraestrutura de rede, DHCP, DNS e segurança básica.",
+                "Acompanhamento do trabalho em equipa, organização de tarefas e documentação técnica."
+            ]
+            }
+        }
+    },
+
+    "Contact": {
+        "title": "Vamos conversar?",
+        "description": "Tens um projeto em mente, uma oportunidade profissional ou simplesmente queres trocar ideias? Entra em contacto comigo.",
+        "location": "Luanda, Angola",
+        "items": {
+            "whatsapp": {
+            "label": "WhatsApp"
+            },
+            "email": {
+            "label": "Email"
+            },
+            "linkedin": {
+            "label": "LinkedIn",
+            "linkedinValue": "Meu perfil profissional"
+            },
+            "github": {
+            "label": "GitHub",
+            "githubValue": "Meus projetos e repositórios"
+            }
+        }
+    },
+
+    "NotFound": {
+        "seoTitle": "Página não encontrada | Nsimba Afonso",
+        "seoDescription": "A página que procuras não foi encontrada. Regressa ao portfólio de Nsimba Afonso para conhecer os seus projetos, competências e serviços.",
+        "imageAlt": "Página não encontrada",
+        "title": "Página não encontrada",
+        "description": "A página que procuras não existe ou foi movida. Verifica o endereço ou volta à página inicial.",
+        "button": "Voltar ao início"
+    }
+}

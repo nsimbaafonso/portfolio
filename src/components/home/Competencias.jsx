@@ -1,8 +1,10 @@
 "use client";
 
+import { useTranslations } from "next-intl";
+
 const skills = [
   {
-    category: "Frontend",
+    category: "frontend",
     technologies: [
       { name: "HTML5", icon: "fab fa-html5" },
       { name: "CSS3", icon: "fab fa-css3-alt" },
@@ -14,7 +16,7 @@ const skills = [
     ],
   },
   {
-    category: "Backend e Base de Dados",
+    category: "backend",
     technologies: [
       { name: "PHP", icon: "fab fa-php" },
       { name: "Laravel", icon: "fab fa-laravel" },
@@ -23,7 +25,7 @@ const skills = [
     ],
   },
   {
-    category: "Inteligência Artificial",
+    category: "artificialIntelligence",
     technologies: [
       { name: "ChatGPT", icon: null },
       { name: "Claude", icon: null },
@@ -33,7 +35,7 @@ const skills = [
     ],
   },
   {
-    category: "Ferramentas",
+    category: "tools",
     technologies: [
       { name: "Git", icon: "fab fa-git-alt" },
       { name: "GitHub", icon: "fab fa-github" },
@@ -43,7 +45,7 @@ const skills = [
     ],
   },
   {
-    category: "Outras Competências",
+    category: "otherSkills",
     technologies: [
       { name: "Redes de Computadores", icon: "fas fa-network-wired" },
       { name: "Suporte Técnico Informático", icon: "fas fa-headset" },
@@ -55,18 +57,19 @@ const skills = [
 ];
 
 export default function Competencias() {
+  const t = useTranslations("Skills");
+
   return (
     <section id="competencias" className="bg-background py-24">
       <div className="mx-auto max-w-7xl px-6">
         {/* Cabeçalho */}
         <div className="mb-12 text-center">
           <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            Competências
+            {t("title")}
           </h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-muted sm:text-base">
-            Tecnologias, ferramentas e conhecimentos que utilizo no
-            desenvolvimento de soluções digitais e na área de informática.
+            {t("description")}
           </p>
         </div>
 
@@ -78,7 +81,7 @@ export default function Competencias() {
               className="group rounded-xl border border-white/10 bg-surface p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50"
             >
               <h3 className="mb-6 text-lg font-semibold text-foreground transition-colors duration-300 group-hover:text-primary">
-                {group.category}
+                {t(`categories.${group.category}`)}
               </h3>
 
               <div className="flex flex-wrap gap-3">

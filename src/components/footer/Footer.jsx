@@ -1,32 +1,45 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
-
-const navigation = [
-  { label: "Início", href: "/" },
-  { label: "Sobre mim", href: "/#sobre-mim" },
-  { label: "Projetos", href: "/#projetos" },
-  { label: "Contato", href: "/#contato" },
-];
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 const socialLinks = [
-  { label: "GitHub", href: "https://github.com/nsimbaafonso", icon: "fab fa-github" },
-  { label: "LinkedIn", href: "https://linkedin.com/in/nsimba-afonso", icon: "fab fa-linkedin-in" },
-  { label: "Instagram", href: "https://instagram.com/nsimbaafonso", icon: "fab fa-instagram" },
+  {
+    label: "GitHub",
+    href: "https://github.com/nsimbaafonso",
+    icon: "fab fa-github",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://linkedin.com/in/nsimba-afonso",
+    icon: "fab fa-linkedin-in",
+  },
+  {
+    label: "Instagram",
+    href: "https://instagram.com/nsimbaafonso",
+    icon: "fab fa-instagram",
+  },
 ];
 
 export default function Footer() {
   const [year, setYear] = useState(null);
+  const t = useTranslations("Footer");
 
   useEffect(() => {
     setYear(new Date().getFullYear());
   }, []);
 
+  const navigation = [
+    { label: t("home"), href: "/" },
+    { label: t("about"), href: "/#sobre-mim" },
+    { label: t("projects"), href: "/#projetos" },
+    { label: t("contact"), href: "/#contato" },
+  ];
+
   return (
     <footer className="border-t border-white/10 bg-background">
       <div className="mx-auto max-w-7xl px-6 py-10">
-
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
 
           {/* Identidade */}
@@ -36,7 +49,7 @@ export default function Footer() {
             </Link>
 
             <p className="mt-2 text-sm text-muted">
-              Desenvolvedor Web
+              {t("profession")}
             </p>
 
             <div className="mt-4 flex items-center gap-4">
@@ -56,7 +69,10 @@ export default function Footer() {
           </div>
 
           {/* Navegação */}
-          <nav aria-label="Navegação do rodapé" className="flex flex-wrap gap-x-6 gap-y-3">
+          <nav
+            aria-label={t("navigation")}
+            className="flex flex-wrap gap-x-6 gap-y-3"
+          >
             {navigation.map((item) => (
               <Link
                 key={item.href}
@@ -67,16 +83,14 @@ export default function Footer() {
               </Link>
             ))}
           </nav>
-
         </div>
 
         {/* Direitos reservados */}
         <div className="mt-8 border-t border-white/10 pt-6">
           <p className="text-center text-xs text-muted md:text-left">
-            &copy; {year ?? "2026"} Nsimba Afonso. Todos os direitos reservados.
+            &copy; {year ?? "2026"} Nsimba Afonso. {t("copyright")}
           </p>
         </div>
-
       </div>
     </footer>
   );

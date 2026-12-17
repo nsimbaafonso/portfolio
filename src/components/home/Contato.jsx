@@ -1,56 +1,57 @@
 "use client";
 
+import { useTranslations } from "next-intl";
+
 const contacts = [
   {
+    key: "whatsapp",
     icon: "fab fa-whatsapp",
-    label: "WhatsApp",
     value: "+244 974 636 955",
     href: "https://wa.me/244974636955?text=Ol%C3%A1%2C%20Afonso!%20Encontrei%20o%20teu%20portf%C3%B3lio%20e%20gostaria%20de%20falar%20contigo%20sobre%20um%20poss%C3%ADvel%20projeto%20ou%20servi%C3%A7o.",
     external: true,
   },
   {
+    key: "email",
     icon: "fas fa-envelope",
-    label: "Email",
     value: "nsimbaafonso0@gmail.com",
     href: "mailto:nsimbaafonso0@gmail.com",
   },
   {
+    key: "linkedin",
     icon: "fab fa-linkedin-in",
-    label: "LinkedIn",
-    value: "Meu perfil profissional",
+    valueKey: "linkedinValue",
     href: "https://linkedin.com/in/nsimba-afonso",
     external: true,
   },
   {
+    key: "github",
     icon: "fab fa-github",
-    label: "GitHub",
-    value: "Meus projetos e repositórios",
+    valueKey: "githubValue",
     href: "https://github.com/nsimbaafonso",
     external: true,
   },
 ];
 
 export default function Contato() {
+  const t = useTranslations("Contact");
+
   return (
     <section id="contato" className="bg-background py-24">
       <div className="mx-auto max-w-5xl px-6">
-        {/* Cabeçalho */}
         <div className="mb-12 text-center">
           <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            Vamos conversar?
+            {t("title")}
           </h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-muted sm:text-base">
-            Tens um projeto em mente, uma oportunidade profissional ou
-            simplesmente queres trocar ideias? Entra em contacto comigo.
+            {t("description")}
           </p>
         </div>
 
-        {/* Contactos */}
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
           {contacts.map((contact) => (
             <a
-              key={contact.label}
+              key={contact.key}
               href={contact.href}
               target={contact.external ? "_blank" : undefined}
               rel={contact.external ? "noopener noreferrer" : undefined}
@@ -62,19 +63,20 @@ export default function Contato() {
 
               <div>
                 <h3 className="font-semibold text-foreground transition-colors duration-300 group-hover:text-primary">
-                  {contact.label}
+                  {t(`items.${contact.key}.label`)}
                 </h3>
 
-                <p className="mt-1 text-sm text-muted">{contact.value}</p>
+                <p className="mt-1 text-sm text-muted">
+                  {contact.value ?? t(`items.${contact.key}.${contact.valueKey}`)}
+                </p>
               </div>
             </a>
           ))}
         </div>
 
-        {/* Localização */}
         <div className="mt-8 flex flex-col items-center justify-center gap-3 text-center text-sm text-muted">
           <i className="fas fa-map-marker-alt text-primary"></i>
-          <span>Luanda, Angola</span>
+          <span>{t("location")}</span>
         </div>
       </div>
     </section>

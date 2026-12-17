@@ -1,0 +1,221 @@
+{
+  "Metadata": {
+    "title": "Nsimba Afonso",
+    "description": "I am Nsimba Afonso, a web developer experienced in creating websites, web applications and management systems. Explore my projects and skills in PHP, Laravel, React and Next.js.",
+    "ogDescription": "Discover Nsimba Afonso's work in website development, web applications and management systems, using technologies such as PHP, Laravel, React and Next.js.",
+    "twitterDescription": "Website development, web applications and management systems. Explore my projects and technical skills.",
+    "keywords": [
+      "Nsimba Afonso",
+      "Web Developer",
+      "Web Programmer",
+      "Website Development",
+      "Web Applications",
+      "Management Systems",
+      "PHP",
+      "Laravel",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "MySQL"
+    ]
+  },
+
+  "Header": {
+    "home": "Home",
+    "about": "About me",
+    "skills": "Skills",
+    "services": "Services",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "selectLanguage": "Select language",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu"
+  },
+
+  "Footer": {
+    "home": "Home",
+    "about": "About me",
+    "projects": "Projects",
+    "contact": "Contact",
+    "profession": "Web Developer",
+    "navigation": "Footer navigation",
+    "copyright": "All rights reserved."
+    },
+
+    "Hero": {
+        "greeting": "Hello, I'm",
+        "subtitle": "I develop digital solutions for ideas and businesses.",
+        "description": "I'm a web developer passionate about technology and creating digital solutions. I build websites and web applications, focusing on functionality, performance and great user experiences.",
+        "projectsButton": "View projects",
+        "contactButton": "Get in touch",
+        "technologies": "Technologies I use",
+        "imageAlt": "Nsimba Afonso, web developer"
+    },
+
+    "About": {
+        "title": "About me",
+        "subtitle": "I turn ideas into functional digital solutions.",
+        "paragraph1": "I'm Nsimba Afonso, a web developer interested in creating websites and applications that solve real problems. I enjoy turning ideas into functional projects, from structure and development to user experience.",
+        "paragraph2": "Throughout my journey, I have developed skills in technologies such as PHP, Laravel, JavaScript, React and Next.js. I constantly seek to improve, learn new technologies and build better solutions.",
+        "button": "Let's talk",
+        "features": {
+            "web": {
+            "title": "Web Development",
+            "description": "Building websites and web applications."
+            },
+            "problems": {
+            "title": "Problem Solving",
+            "description": "Developing solutions for real-world needs."
+            },
+            "learning": {
+            "title": "Continuous Learning",
+            "description": "Constantly improving my technical skills."
+            },
+            "technology": {
+            "title": "New Technologies",
+            "description": "Exploring modern tools and technologies."
+            }
+        }
+    },
+
+    "Skills": {
+        "title": "Skills",
+        "description": "Technologies, tools and knowledge I use to develop digital solutions and work in the IT field.",
+        "categories": {
+            "frontend": "Frontend",
+            "backend": "Backend and Databases",
+            "artificialIntelligence": "Artificial Intelligence",
+            "tools": "Tools",
+            "otherSkills": "Other Skills"
+        }
+    },
+
+    "Services": {
+        "title": "Services",
+        "description": "Technology solutions that help businesses and individuals develop their ideas and improve their processes.",
+        "button": "Request a service",
+        "items": {
+            "websites": {
+            "title": "Website Development",
+            "description": "Creation of modern, responsive and professional websites for companies, businesses and personal brands."
+            },
+            "applications": {
+            "title": "Web Applications",
+            "description": "Development of functional and dynamic web applications tailored to each project's needs."
+            },
+            "management": {
+            "title": "Management Systems",
+            "description": "Creation of systems to manage information, customers, activities and business processes."
+            },
+            "technicalSupport": {
+            "title": "Maintenance and Technical Support",
+            "description": "Technical assistance, computer maintenance and troubleshooting."
+            }
+        }
+    },
+
+    "Projects": {
+        "title": "Projects",
+        "description": "Some of the projects I've developed, applying my knowledge and technologies to create digital solutions.",
+        "viewProject": "View project",
+        "sourceCode": "Source code",
+        "items": {
+            "imotec": {
+            "category": "Corporate Website",
+            "description": "Corporate website for a construction company, showcasing its services, projects and company information.",
+            "imageAlt": "Image of the {title} project"
+            },
+            "mesaAngola": {
+            "category": "Website",
+            "description": "Digital platform developed to present information and provide easier access to Mesa Angola's services.",
+            "imageAlt": "Image of the {title} project"
+            },
+            "contamais": {
+            "category": "Corporate Website",
+            "description": "Corporate website for an accounting company, showcasing its services and contact channels.",
+            "imageAlt": "Image of the {title} project"
+            }
+        }
+    },
+
+    "Experience": {
+        "title": "Experience",
+        "description": "My professional journey and the experiences that have contributed to developing my skills.",
+        "current": "Current",
+        "items": {
+            "hossidev": {
+            "role": "Front-end Developer",
+            "period": "April 2026 – Present",
+            "duration": "9 months",
+            "location": "On-site",
+            "description": [
+                "Development of web interfaces and features.",
+                "Provision of IT technical support."
+            ]
+            },
+            "nwayami": {
+            "role": "Front-end Developer",
+            "period": "October 2025 – April 2026",
+            "duration": "7 months",
+            "location": "On-site",
+            "description": [
+                "Web development.",
+                "Creation of corporate websites.",
+                "Technical support.",
+                "Integrations and optimizations."
+            ]
+            },
+            "cfp": {
+            "role": "Full Stack Developer (Intern)",
+            "period": "March 2025 – June 2025",
+            "duration": "4 months",
+            "location": "Luanda, Angola",
+            "description": []
+            },
+            "autonomous": {
+            "role": "Technical Advisor for Final Course Project",
+            "period": "June 2022 – July 2022",
+            "duration": "2 months",
+            "location": "Instituto Médio Politécnico Alda Lara",
+            "description": [
+                "Guided technical secondary school students in developing a practical networking project.",
+                "Simulated a corporate LAN network using VirtualBox and multiple virtual machines.",
+                "Taught network infrastructure concepts, DHCP, DNS and basic security.",
+                "Supervised teamwork, task organization and technical documentation."
+            ]
+            }
+        }
+    },
+
+    "Contact": {
+        "title": "Let's talk?",
+        "description": "Have a project in mind, a professional opportunity or simply want to exchange ideas? Get in touch with me.",
+        "location": "Luanda, Angola",
+        "items": {
+            "whatsapp": {
+            "label": "WhatsApp"
+            },
+            "email": {
+            "label": "Email"
+            },
+            "linkedin": {
+            "label": "LinkedIn",
+            "linkedinValue": "My professional profile"
+            },
+            "github": {
+            "label": "GitHub",
+            "githubValue": "My projects and repositories"
+            }
+        }
+    },
+
+    "NotFound": {
+        "seoTitle": "Page Not Found | Nsimba Afonso",
+        "seoDescription": "The page you're looking for could not be found. Return to Nsimba Afonso's portfolio to explore projects, skills and services.",
+        "imageAlt": "Page not found",
+        "title": "Page not found",
+        "description": "The page you're looking for doesn't exist or has been moved. Check the URL or return to the homepage.",
+        "button": "Back to home"
+    }
+}
